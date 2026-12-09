@@ -1,0 +1,1 @@
+{"name":"curium","private":true,"version":"1.0.0","type":"module","scripts":{"serve":"node server.mjs","generate:modules":"node scripts/generate-modules.mjs","test":"node tests/catalog.test.mjs"}}
